@@ -1,0 +1,7 @@
+{
+  "name": "zariblox-server",
+  "version": "1.0.0",
+  "main": "zariblox-server.js",
+  "scripts": { "start": "node zariblox-server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
